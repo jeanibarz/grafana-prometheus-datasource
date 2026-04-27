@@ -3,9 +3,9 @@ module github.com/grafana/grafana-prometheus-datasource/pkg/promlib
 go 1.25.7
 
 require (
-	github.com/grafana/dskit v0.0.0-20260108123158-1a1acfb6ef2e
-	github.com/grafana/grafana-plugin-sdk-go v0.290.0
-	github.com/grafana/grafana/apps/scope v0.0.0-20251007093103-792853df9134
+	github.com/grafana/dskit de42b217b3c1
+	github.com/grafana/grafana-plugin-sdk-go v0.291.1
+	github.com/grafana/grafana/apps/scope v0.0.85-test
 	github.com/grafana/schemads v0.0.9
 	github.com/json-iterator/go v1.1.12
 	github.com/prometheus/client_golang v1.23.2
@@ -15,7 +15,7 @@ require (
 	go.opentelemetry.io/otel v1.43.0
 	go.opentelemetry.io/otel/trace v1.43.0
 	google.golang.org/protobuf v1.36.11
-	k8s.io/apimachinery v0.35.1
+	k8s.io/apimachinery v0.35.4
 )
 
 require (
